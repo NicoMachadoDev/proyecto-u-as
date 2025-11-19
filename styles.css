@@ -1,0 +1,47 @@
+ h1, p, h2, h3, ul, li, a, button {
+          text-align: center;
+        }
+        ul {
+          list-style: none;
+          padding: 0;
+          margin: 0; 
+        }
+        body {
+          background-image:url("imagen/fondounas.png");
+        background-size: cover;
+         background-repeat: no-repeat;
+         background-position: center;
+        }
+        #title {
+         background: linear-gradient(to right, beige, pink, purple);
+        height: 40vh;
+        font-size: 60px;
+        }
+        .fotos {
+          text-align: center;
+        }
+        h1 {
+         color: purple;
+        }
+        h2 {
+         font-family: sans-serif;
+        }
+        p {
+         font-style: italic;
+        }
+        a {
+         color: blue;
+        }
+        a:hover {
+         color: beige;
+        }
+       img {
+        margin-left: 25px;
+        margin-right: 25px;
+        padding: 20px;
+        border: 2px solid black;
+        border-radius: 10px;
+       }
+       h3 {
+        margin: 30px;
+       }
